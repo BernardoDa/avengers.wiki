@@ -5,4 +5,4 @@ Hola mundo
 ### Para mas info
 
 contacto 
-aqui
+[aqui](about)
