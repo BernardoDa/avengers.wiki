@@ -1,5 +1,4 @@
-# Home[Home](home)
-
+# [Home](home)
 
 ## Body
 
